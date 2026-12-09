@@ -1,0 +1,47 @@
+[
+  {
+    "photo": "image/TB1.webp",
+    "title": "Розовый слайм",
+    "description": "Всеядный обитатель Высохшего рифа."
+  },
+  {
+    "photo": "image/TB2.webp",
+    "title": "Мяуровый слайм",
+    "description": "Любит мясную пищу."
+  },
+  {
+    "photo": "image/TB7.webp",
+    "title": "Фосфорный слайм",
+    "description": "Светится и появляется ночью."
+  },
+  {
+    "photo": "image/TB4.webp",
+    "title": "Медовый слайм",
+    "description": "Предпочитает фрукты."
+  },
+  {
+    "photo": "image/TB5.png",
+    "title": "Золотой слайм",
+    "description": "Он блестит."
+  },
+  {
+    "photo": "image/LTB1.webp",
+    "title": "Высохший риф",
+    "description": "Начальная область игры."
+  },
+  {
+    "photo": "image/LTB2.webp",
+    "title": "Мшистый покров",
+    "description": "Область с густой растительностью."
+  },
+  {
+    "photo": "image/LTB3.webp",
+    "title": "Карьер Индиго",
+    "description": "Каменистая область."
+  },
+  {
+    "photo": "image/LTB4.webp",
+    "title": "Стеклянная пустыня",
+    "description": "Засушливая область игрового мира."
+  }
+]

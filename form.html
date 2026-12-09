@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Отзывы — Slime Rancher</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<header>
+    <a href="index.html"><img class="logo" src="image/TBlogo.webp" alt="Slime Rancher"></a>
+    <nav><a href="index.html">Главная</a>
+<a href="info.html">Виды слаймов</a>
+<a href="photos.html">Галерея</a>
+<a href="program.html">Об авторе</a>
+<a href="form.html" class="active" aria-current="page">Отзывы</a></nav>
+</header>
+<main>
+<h1>Оставить отзыв об игре</h1>
+<form action="https://www.google.com" target="_blank">
+    <label for="nickname">Имя или игровой ник</label>
+    <input id="nickname" name="nickname" type="text" value="Player" required>
+    <label for="slime">Любимый слайм</label>
+    <input id="slime" name="favorite_slime" type="text" value="Розовый слайм" required>
+    <label for="rating">Оценка игры (от 1 до 10)</label>
+    <input id="rating" name="game_rating" type="number" min="1" max="10" value="10" required>
+    <fieldset>
+        <legend>Посоветуешь игру друзьям?</legend>
+        <label class="radio"><input type="radio" name="recommend_game" value="yes" checked required> Да</label>
+        <label class="radio"><input type="radio" name="recommend_game" value="no"> Нет</label>
+    </fieldset>
+    <label for="comment">Комментарий</label>
+    <textarea id="comment" name="review" rows="4" required>Мне нравится исследовать мир и собирать слаймов.</textarea>
+    <button type="submit">Отправить отзыв</button> <button type="reset" class="secondary">Сбросить</button>
+</form>
+</main>
+<footer><a href="#top">К началу страницы ↑</a> · <a href="https://www.slimerancher.com/" target="_blank">Официальный сайт игры</a></footer>
+</body>
+</html>
