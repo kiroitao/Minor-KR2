@@ -15,5 +15,5 @@ fetch("data/photos.json")
         }
     })
 .catch(() => {
-    document.getElementById("people-list").textContent = "Ошибка загрузки";
+    document.getElementById("photo-list").textContent = "Ошибка загрузки";
 });
